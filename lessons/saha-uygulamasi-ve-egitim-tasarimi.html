@@ -1,0 +1,122 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Uygulama · Saha</span>
+    <span class="src">Form &amp; 90'lık Örnek Rapor · <a href="../assignments/tdp-final-report-example-90.pdf">Örnek Final Raporu (PDF) ↗</a> · <a href="../assignments/proje-formu-robotik-kodlama.pdf">Robotik Formu (PDF) ↗</a></span>
+  </div>
+  <h1>Saha Uygulaması: Robotik ve Algoritma Atölyesi</h1>
+  <p class="lead">Mecdude Başakıncı Ortaokulu'nda 90 puan alan gerçek uygulama vakası: bilgisayar mühendisliği kavramlarını ortaokul düzeyine indirme, 4 uygulama evresi ve canlı akış şeması izleyici.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="pedagojik-sadelestirme" data-min="3">
+  <h2>Mühendislik Bilgisini Ortaokul Seviyesine Nasıl İndirirsin?</h2>
+  <div class="box box--intuition"><span class="box__label">Sezgi · Kod Sözdiziminden Önce Düşünme Disiplini</span>
+    <p>Bir 6. veya 7. sınıf öğrencisine ilk derste derleyici hataları ve bellek adresleri anlatırsan ilgisini 5 dakikada kaybedersin. Mecdude Başakıncı Ortaokulu'nda 90 puan alan <em>"Algoritmalarla Geleceği İnşa Etmek: Sistematik Düşünme Atölyesi"</em> ekibi tam tersini yaptı: ilk hafta tek satır kod yazmadan <strong>çay demleme</strong> ve <strong>okula hazırlık</strong> rutinleriyle algoritma mantığını öğretti.</p>
+  </div>
+  <p>Bölümün <em>Robotik ve Kodlama</em> şablonundaki 5 amaç da aynı çizgiyi vurgular: temel beceri kazandırmak, bilimsel/eleştirel/yaratıcı düşünmeyi geliştirmek, teknoloji kariyerine ilham vermek, üniversite öğrencisinin iletişim/ekip becerisini güçlendirmek ve <strong>eğitimde fırsat eşitliğini</strong> desteklemek.</p>
+  <div class="box box--rule"><span class="box__label">Kural · 4 Aşamalı Saha İşleyişi (Madde 7)</span>
+    <ol>
+      <li><strong>Planlama:</strong> Okul yönetimi ve bilişim öğretmeniyle resmi iletişim; okul müfredatına ve öğrenci seviyesine uygun başlık seçimi; kesin tarihli takvim (ör. 6 Mart ve 13 Mart 2026).</li>
+      <li><strong>Hazırlık:</strong> Günlük hayat örneklerinin hazırlanması, akış şeması sembol şablonları ve etkileşimli tahta materyalleri, danışman öğretim üyesi onayı.</li>
+      <li><strong>Uygulama:</strong> Teorik anlatım + tahtada uygulamalı çizim + oyunlaştırılmış soru-cevap ile aktif katılım.</li>
+      <li><strong>Sonuçlandırma ve Değerlendirme:</strong> Gözlem notları, öğrenci geri bildirimleri ve ekip içi öz değerlendirme toplantısı.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="lsec" id="vaka-mecdude-basakinci" data-min="3">
+  <h2>Gerçek Vaka: Mecdude Başakıncı Ortaokulu (2 Haftalık Akış)</h2>
+  <p>Bahar 2025–2026 döneminde Doç. Dr. Alper Özcan danışmanlığında 3 kişilik CSE ekibi tarafından yürütülen ve <strong>90 puan</strong> alan projenin somut haftalık tasarımı şöyledir:</p>
+  <ul>
+    <li><strong>1. Hafta (06.03.2026) — Algoritma Mantığı ve Problem Çözme:</strong> Karmaşık bir işin en mantıklı ve en kısa işlem basamaklarına bölünmesi; çay demleme, yemek tarifi ve sabah okula hazırlanma rutinleri üzerinden analitik sıralama pratiği.</li>
+    <li><strong>2. Hafta (13.03.2026) — Akış Şeması Sembolleri ve Görsel Diyagramlar:</strong> Önceki hafta kurulan algoritmaların 4 evrensel sembolle görselleştirilmesi: <strong>Elips (Terminal: Başla/Bitir)</strong>, <strong>Paralelkenar (Giriş/Çıkış)</strong>, <strong>Dikdörtgen (İşlem)</strong> ve <strong>Eşkenar Dörtgen (Karar/Koşul)</strong>. Öğrenciler bizzat tahtaya çıkarak kendi algoritmalarını çizip basit mantık hatalarını (<em>bug</em>) fark etti.</li>
+  </ul>
+  <div class="box box--example"><span class="box__label">Örnek · Sıfır Maliyetli (Zero-Cost) Atölye Modeli</span>
+    <p>Örnek raporun 10. maddesinde bütçe net biçimde belgelenmiştir: <em>"Proje için herhangi bir maddi maliyet gerekmemiştir. Tüm etkinlikler mevcut okul olanakları (etkileşimli tahta) ve ücretsiz çevrimiçi araçlar kullanılarak yapılmıştır."</em> Yüksek bütçe değil, yüksek pedagojik etki ödüllendirilir.</p>
+  </div>
+</section>
+
+<section class="lsec" id="akis-semasi-stepper" data-min="4">
+  <h2>Canlı Atölye Örneği: Tek–Çift Sayı Akış Şeması İzleyici</h2>
+  <p>90 puanlık raporda 2. haftanın sınıf içi problem seti olarak özellikle <strong>tek–çift sayı kontrolü</strong> verilmiştir. Bir tam sayı $n$ için karar koşulu $n \bmod 2 = 0$ (kalan sıfır ise <em>Çift</em>, değilse <em>Tek</em>) olarak yazılır. Aşağıdaki izleyicide ortaokul tahtasında öğrencilerin adım adım takip ettiği akış şemasının hem $n = 14$ hem de $n = 7$ girdileriyle nasıl çalıştığını izle:</p>
+  <div id="tdp-flowchart-stepper"></div>
+  <div class="quiz" id="q-saha-1">
+    <p class="quiz__q">Sınıf içi tek–çift sayı kontrolü akış şemasında "$n \bmod 2 = 0$ mı?" sorusu hangi evrensel sembolün içine yazılır?</p>
+    <button class="quiz__opt">Elips (Terminal)<span class="why">Elips yalnızca algoritmanın Başla ve Bitir uçları için kullanılır.</span></button>
+    <button class="quiz__opt">Dikdörtgen (İşlem)<span class="why">Dikdörtgen atama ve aritmetik hesaplama adımlarını gösterir, dallanma yapmaz.</span></button>
+    <button class="quiz__opt" data-correct>Eşkenar dörtgen (Karar / Koşul)<span class="why">Doğru. Evet/Hayır şeklinde iki kola ayrılan tüm karar mekanizmaları eşkenar dörtgenle çizilir.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="sinif-yonetimi-tuzaklar" data-min="2">
+  <h2>Saha Uygulamasında Sık Yapılan Hatalar</h2>
+  <div class="box box--trap"><span class="box__label">Tuzak · Sadece Slayt Okumak ve Tek Yönlü Anlatım</span>
+    <p>Üniversite dersi gibi 40 dakika boyunca tek taraflı slayt okumak ortaokul ve lise öğrencilerinde kopmaya yol açar. Örnek raporda başarının anahtarı <strong>öğrencileri tahtaya kaldırmak</strong>, günlük hayat senaryolarıyla sohbet başlatmak ve basit mantık hatalarını (bug) onların kendilerinin yakalamasını sağlamaktı.</p>
+  </div>
+  <div class="quiz" id="q-saha-2">
+    <p class="quiz__q">Mecdude Başakıncı Ortaokulu örneğinde öğrencilerin derse aktif katılımını ve başarısını kanıtlayan en somut gözlem hangisidir?</p>
+    <button class="quiz__opt" data-correct>Öğrencilerin tahtaya çıkarak kendi akış diyagramlarını çizmeleri ve basit mantık hatalarını (bug) kendi başlarına fark etmeleri<span class="why">Doğru. 90'lık raporda hem tahta çizimleri hem de öğrencilerin mantık hatalarını kendilerinin yakalaması somut gözlemsel çıktı olarak belgelenmiştir.</span></button>
+    <button class="quiz__opt">Okula yeni bilgisayar laboratuvarı satın alınması<span class="why">Proje sıfır maliyetle mevcut okul olanakları kullanılarak yürütülmüştür.</span></button>
+    <button class="quiz__opt">Öğrencilerin derste hiç soru sormadan sessizce beklemesi<span class="why">Tam tersine, öğrencilerin merakla soru sorması ve etkileşimli katılımı olumlu başarı göstergesidir.</span></button>
+  </div>
+</section>
+
+</article>
+<script>
+(() => {
+  const inputs = [14, 7];
+  const frames = [];
+  for (const n of inputs) {
+    const rem = n % 2;
+    const isEven = rem === 0;
+    frames.push(
+      { n, node: "start", res: "—", branch: null, caption: `<strong>Girdi $n = ${n}$ · Başla (Elips):</strong> Terminal sembolü algoritmanın başlangıç noktasını işaretler.` },
+      { n, node: "input", res: `n = ${n}`, branch: null, caption: `<strong>Giriş (Paralelkenar):</strong> Öğrenciden sayı alınır: $n = ${n}$.` },
+      { n, node: "proc", res: `${n} mod 2 = ${rem}`, branch: null, caption: `<strong>İşlem (Dikdörtgen):</strong> $2$'ye bölümden kalan hesaplanır: $${n} \\bmod 2 = ${rem}$.` },
+      { n, node: "dec", res: isEven ? "EVET (kalan 0)" : "HAYIR (kalan 1)", branch: isEven ? "yes" : "no", caption: `<strong>Karar (Eşkenar Dörtgen):</strong> Kalan $0$'a eşit mi? $${rem} = 0$ koşulu <strong>${isEven ? "Doğru (Evet)" : "Yanlış (Hayır)"}</strong> koluna dallanır.` },
+      { n, node: isEven ? "out-even" : "out-odd", res: isEven ? "Çıktı: ÇİFT" : "Çıktı: TEK", branch: isEven ? "yes" : "no", caption: `<strong>Çıktı (Paralelkenar):</strong> Ekrana/tahtaya <strong>"${isEven ? "Çift Sayı" : "Tek Sayı"}"</strong> yazdırılır ve <em>Bitir (Elips)</em> terminaline geçilir.` }
+    );
+  }
+  const el = document.getElementById("tdp-flowchart-stepper");
+  if (el && window.Lab) {
+    Lab.stepper(el, {
+      title: "Akış Şeması İzleyici · Tek–Çift Sayı Kontrolü (n = 14 ve n = 7)",
+      frames,
+      render(f, idx, stage) {
+        const box = (id, label, shape) => {
+          const active = f.node === id;
+          const b = active ? "var(--accent)" : "var(--border-strong)";
+          const bg = active ? "var(--ok-bg)" : "var(--paper)";
+          const rad = shape === "oval" ? "999px" : (shape === "diamond" ? "4px" : "8px");
+          const skew = shape === "para" ? "transform:skewX(-10deg);" : "";
+          const unskew = shape === "para" ? "display:inline-block;transform:skewX(10deg);" : "";
+          return `<div style="padding:7px 12px;border:2px solid ${b};border-radius:${rad};background:${bg};color:var(--fg);font-size:13px;font-weight:${active ? 700 : 500};text-align:center;${skew}"><span style="${unskew}">${label}</span></div>`;
+        };
+        stage.innerHTML = `<div style="display:flex;flex-direction:column;align-items:center;gap:6px">
+          <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;align-items:center">
+            ${box("start", "Başla (Elips)", "oval")}
+            <span style="color:var(--fg-subtle)">→</span>
+            ${box("input", `Giriş: n = ${f.n} (Paralelkenar)`, "para")}
+            <span style="color:var(--fg-subtle)">→</span>
+            ${box("proc", "kalan = n mod 2 (Dikdörtgen)", "rect")}
+          </div>
+          <span style="color:var(--fg-subtle)">↓</span>
+          ${box("dec", "kalan == 0 ? (Eşkenar Dörtgen)", "diamond")}
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;width:100%;max-width:440px;margin-top:4px">
+            <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+              <span class="chip" style="background:${f.branch === "yes" ? "var(--ok-bg)" : "var(--paper)"};color:${f.branch === "yes" ? "var(--ok)" : "var(--fg-subtle)"}">Evet ↓</span>
+              ${box("out-even", 'Yaz: "Çift Sayı"', "para")}
+            </div>
+            <div style="display:flex;flex-direction:column;align-items:center;gap:4px">
+              <span class="chip" style="background:${f.branch === "no" ? "var(--warn-bg)" : "var(--paper)"};color:${f.branch === "no" ? "var(--warn)" : "var(--fg-subtle)"}">Hayır ↓</span>
+              ${box("out-odd", 'Yaz: "Tek Sayı"', "para")}
+            </div>
+          </div>
+          <p class="src" style="margin:6px 0 0">Aktif Test: <strong>n = ${f.n}</strong> · Anlık Durum: <strong>${f.res}</strong></p>
+        </div>`;
+      }
+    });
+  }
+})();
+</script>

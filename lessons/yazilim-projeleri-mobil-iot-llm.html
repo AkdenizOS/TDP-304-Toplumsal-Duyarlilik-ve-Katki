@@ -1,0 +1,72 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Uygulama · Yazılım</span>
+    <span class="src">Slayt 13–16 · <a href="../resources/slides/tdp304-ders-tanitim-slaytlari.pdf">TDP 304 Tanıtım Slaytları (PDF) ↗</a></span>
+  </div>
+  <h1>Yazılım Projeleri: Mobil, IoT ve Fine-Tune LLM</h1>
+  <p class="lead">Kurum kontenjanı dolduğunda açılan 4 kişilik yazılım rotası: KADES/PatimeGelsin/UYUMA tarzı Mobil+IoT sistemleri ve DeepSeek/Llama ile fine-tune edilmiş sesli chatbot mimarisi.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="yazilim-rotasi-kurallari" data-min="3">
+  <h2>Sosyal Sorumluluk Yazılım Projesinin 3 Zorunlu Şartı</h2>
+  <div class="box box--intuition"><span class="box__label">Sezgi · Ticari Uygulama Değil, Kamusal Fayda</span>
+    <p>Herhangi bir e-ticaret ya da not tutma uygulaması TDP 304 projesi değildir. Yazılım rotasında temel soru şudur: <em>"Bu uygulama toplumun kırılgan bir grubunun (kadınlar, engelliler, yaşlılar, çocuklar, sokak hayvanları, afetzedeler) hangi somut sorununu çözüyor?"</em></p>
+  </div>
+  <div class="box box--rule"><span class="box__label">Kural · Yazılım Rotası Çerçevesi (Duyuru + Slayt 13–16)</span>
+    <ul>
+      <li><strong>Ekip üst sınırı:</strong> En fazla <strong>4 kişi</strong> ($1 \le n \le 4$).</li>
+      <li><strong>Toplumsal fayda:</strong> Açık, ölçülebilir sosyal sorumluluk odağı zorunludur.</li>
+      <li><strong>Zorunlu teknoloji kulvarı:</strong> Proje ya <em>Mobil + IoT tabanlı uygulama</em> (Slayt 13–15) ya da <em>DeepSeek / Llama fine-tune edilmiş Mobil + LLM tabanlı sesli chatbot</em> (Slayt 16) olmak zorundadır.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="lsec" id="mobil-iot-ornekleri" data-min="4">
+  <h2>Kulvar 1: Mobil ve IoT Tabanlı Sosyal Sorumluluk Uygulamaları</h2>
+  <p>Slayt 13, 14 ve 15'te Mobil ve IoT tabanlı sosyal sorumluluk projeleri için ilham kaynağı olarak üç gerçek uygulama örneği verilmiştir:</p>
+  <ul>
+    <li><strong>KADES — Kadın Destek Uygulaması (Slayt 13):</strong> T.C. İçişleri Bakanlığı Emniyet Genel Müdürlüğü'nün tek dokunuşla acil yardım çağıran konum tabanlı uygulaması. <em>IoT eklentisi örneği:</em> Telefonu çıkaramadan alarm tetikleyen gizli BLE panik butonu veya düşme/darbe sensörlü giyilebilir bileklik.</li>
+    <li><strong>PatimeGelsin (Slayt 14):</strong> Sokak ve evcil hayvanların beslenme ve bakım ihtiyaçlarını harita/konum üzerinden destekleyen mobil platform. <em>IoT eklentisi örneği:</em> Barınak veya mahalle beslenme noktalarındaki mama/su seviyesini ağırlık (load cell) ya da ultrasonik sensörle ölçüp haritada "mama azaldı" uyarısı veren akıllı kap.</li>
+    <li><strong>UYUMA — Uyuşturucu ile Mücadele Uygulaması (Slayt 15):</strong> SMS doğrulama + kimlik gizliliği + tek tuşla konum bazlı ihbar mekanizması sunan kamu güvenliği uygulaması. <em>IoT eklentisi örneği:</em> Okul çevresi veya kapalı alanlarda acil uyarı/çevre izleme düğümü.</li>
+  </ul>
+  <div class="box box--example"><span class="box__label">Örnek · IoT Uçtan Uca Gecikme ve Pil Bütçesi</span>
+    <p>KADES benzeri bir acil durum BLE butonunda sensör tetikleme ($t_s = 40\text{ ms}$), Bluetooth ile telefona aktarım ($t_{\text{BLE}} = 120\text{ ms}$) ve sunucuya konum paketi gönderimi ($t_{\text{net}} = 440\text{ ms}$) toplam $T = t_s + t_{\text{BLE}} + t_{\text{net}} = 600\text{ ms} = 0{,}6\text{ s}$ sürer. Acil yardım sistemlerinde bu toplamın $T &lt; 2\text{ s}$ altında kalması kritik tasarım hedefidir.</p>
+  </div>
+  <div class="quiz" id="q-yazilim-1">
+    <p class="quiz__q">Slayt 13–15'teki "Mobil ve IoT tabanlı uygulama olması zorunludur" şartına göre yalnızca statik bilgi sayfaları içeren bir hayvan sahiplenme uygulaması neden eksiktir?</p>
+    <button class="quiz__opt" data-correct>Hem etkileşimli mobil toplumsal fayda akışını hem de fiziksel dünyadan veri alan/tetikleyen IoT bileşenini içermediği için<span class="why">Doğru. Slayt 13–15 açıkça Mobil + IoT bileşeninin birlikte kullanılmasını zorunlu tutar.</span></button>
+    <button class="quiz__opt">Hayvan hakları toplumsal duyarlılık kapsamına girmediği için<span class="why">Tam tersine, Slayt 8'de hayvan barınakları ve Slayt 14'te PatimeGelsin doğrudan örnek verilmiştir.</span></button>
+    <button class="quiz__opt">Yalnızca 10 kişilik ekipler mobil uygulama yapabildiği için<span class="why">Yazılım projeleri en fazla 4 kişilik ekiplerle yürütülür.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="mobil-llm-chatbot" data-min="4">
+  <h2>Kulvar 2: Mobil ve Fine-Tune Edilmiş LLM Tabanlı Sesli Chatbot</h2>
+  <p>Slayt 16, ikinci yazılım kulvarını çok net bir teknik gereksinimle tanımlar: <strong>Mobil ve LLM tabanlı sesli chatbot uygulama olması zorunludur (DeepSeek ve Llama ile kendi dil modelinizi fine-tune yapılması zorunludur).</strong></p>
+  <p>Slayttaki ekran görüntüsü, gerçek zamanlı şehir içi toplu taşıma rehberini (<em>"En iyi rotayı seç — Gerçek Zamanlı Varış"</em>, <em>"Çevrendeki tüm hatlar"</em>, <em>"İnmene az kaldı!"</em>) gösterir. Bu yapının <strong>görme engelli, yaşlı veya şehre yeni gelen bireyler</strong> için sesli asistanla birleştirilmesi güçlü bir toplumsal erişilebilirlik projesidir:</p>
+  <ol>
+    <li><strong>Ses → Metin (STT — Speech-to-Text):</strong> Kullanıcının Türkçe sesli sorusu (<em>"En yakın otobüs kaç dakikada gelir, hangi durakta inmeliyim?"</em>) metne çevrilir.</li>
+    <li><strong>Fine-Tuned LLM (DeepSeek / Llama):</strong> Hazır genel bir API'yi doğrudan çağırmak yerine, açık ağırlıklı <strong>DeepSeek</strong> veya <strong>Llama</strong> modeli alana özgü veri setiyle (ör. Antalya ulaşım hatları, erişilebilirlik kuralları, acil yardım yönergeleri) <strong>ince ayar (fine-tuning / LoRA-QLoRA)</strong> yapılarak uzmanlaştırılır.</li>
+    <li><strong>Metin → Ses (TTS — Text-to-Speech):</strong> Modelin kısa, anlaşılır yanıtı kullanıcıya sesli olarak okunur.</li>
+  </ol>
+  <div class="box box--example"><span class="box__label">Örnek · LoRA ile Parametre Verimli Fine-Tuning</span>
+    <p>7 milyar parametreli ($7 \times 10^9$) bir Llama/DeepSeek modelinin tamamını eğitmek yerine LoRA adaptörüyle yaklaşık $1{,}4 \times 10^7$ parametre güncellendiğinde eğitilen oran yalnızca $\frac{1{,}4 \times 10^7}{7 \times 10^9} = 0{,}002 = \%0{,}2$ olur. Böylece öğrenci ekiplerinin elindeki sınırlı GPU kaynaklarıyla da gerçek fine-tuning yapılabilir.</p>
+  </div>
+</section>
+
+<section class="lsec" id="etik-ve-guvenilirlik" data-min="2">
+  <h2>Sosyal Sorumluluk Yazılımlarında Etik, Gizlilik ve Sınırlar</h2>
+  <div class="box box--trap"><span class="box__label">Tuzak · Sadece API Anahtarı Bağlayıp "LLM Yaptık" Demek</span>
+    <p>Slayt 16'daki koşul çok açıktır: hazır bir bulut chatbot API'sine sadece prompt göndermek <strong>yeterli değildir</strong>; DeepSeek veya Llama üzerinde kendi veri setinizle <strong>fine-tune</strong> sürecini (veri seti, eğitim parametreleri, değerlendirme metrikleri) belgelemeniz gerekir. Ayrıca acil yardım ve ulaşım gibi kritik alanlarda halüsinasyon (yanlış durak/adres üretme) riskine karşı <strong>gerçek zamanlı veri doğrulaması</strong> ve <strong>KVKK konum gizliliği</strong> sağlanmalıdır.</p>
+  </div>
+  <div class="quiz" id="q-yazilim-2">
+    <p class="quiz__q">Slayt 16'daki sesli chatbot projesini seçen 4 kişilik bir ekip, yalnızca hazır bir ticari API'ye sistem promptu yazarak teslim ederse hangi zorunlu şartı ihlal etmiş olur?</p>
+    <button class="quiz__opt">Ekip büyüklüğü üst sınırını<span class="why">4 kişilik ekip yazılım projeleri için izin verilen üst sınır içindedir.</span></button>
+    <button class="quiz__opt" data-correct>DeepSeek veya Llama ile kendi dil modelini fine-tune etme zorunluluğunu<span class="why">Doğru. Slayt 16 açıkça DeepSeek ve Llama ile kendi dil modelinin fine-tune yapılmasını zorunlu kılar.</span></button>
+    <button class="quiz__opt">Mobil uygulama geliştirme kuralını<span class="why">Ekip mobil arayüz geliştirmiş olsa bile fine-tune zorunluluğunu yerine getirmemiştir.</span></button>
+  </div>
+</section>
+
+</article>

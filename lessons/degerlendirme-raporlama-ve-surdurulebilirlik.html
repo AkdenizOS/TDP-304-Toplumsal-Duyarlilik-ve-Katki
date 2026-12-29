@@ -1,0 +1,121 @@
+<header class="lesson-head">
+  <div class="lesson-head__meta">
+    <span class="chip chip--final">Final · Raporlama</span>
+    <span class="src">Slayt 11 · <a href="../resources/slides/tdp304-ders-tanitim-slaytlari.pdf">Slayt 11 (PDF) ↗</a> · <a href="../assignments/tdp-final-report-example-90.pdf">90 Puanlık Örnek Rapor (PDF) ↗</a></span>
+  </div>
+  <h1>Notlandırma, Sonuç Raporu ve Sürdürülebilirlik</h1>
+  <p class="lead">TDP 304 notlandırma esası, 90 puan alan gerçek final raporunun güçlü yönleri, dört parçalı sonuç değerlendirmesi ve sürdürülebilirlik stratejileri.</p>
+</header>
+
+<article class="lesson">
+
+<section class="lsec" id="notlandirma-esaslari" data-min="3">
+  <h2>TDP 304 Notlandırması Neye Dayanır?</h2>
+  <div class="box box--intuition"><span class="box__label">Sezgi · Kâğıt Üstünde Plan Değil, Gerçekleştirilen Etkinlik</span>
+    <p>Proje önerisi ne kadar parlak yazılmış olursa olsun, TDP 304'te notu belirleyen asıl unsur sahada hedef kitleyle gerçekten ne yapıldığı ve bunun sonuç raporunda ne kadar somut kanıtlarla aktarıldığıdır.</p>
+  </div>
+  <div class="box box--rule"><span class="box__label">Kural · Notlandırma İlkeleri (Slayt 11)</span>
+    <p>Slayt 11 notlandırmayı 5 eğitim/katkı amacına ve tek bir net ilkeye bağlar: <strong>"Notlar ilgili lise ve ortaokuldaki öğrencilerin gerçekleştirdiği etkinlikler üzerinden verilecektir."</strong></p>
+    <ul>
+      <li>Temel robotik, kodlama veya algoritmik düşünme becerisinin aktarılması,</li>
+      <li>Bilimsel, eleştirel ve yaratıcı düşünme yeteneklerinin desteklenmesi,</li>
+      <li>Teknoloji kariyerine ilgi ve motivasyon kazandırılması,</li>
+      <li>Üniversite ekibinin ekip çalışması, problem çözme ve topluma katkı sergilemesi,</li>
+      <li>Eğitimde fırsat eşitliğinin desteklenmesi.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="lsec" id="doksan-puanlik-rapor-anatomisi" data-min="4">
+  <h2>90 Puanlık Final Raporunun 4 Parçalı Değerlendirme Yapısı</h2>
+  <p>Repodaki <code>TDP_Final_Report_Example_90.pdf</code> incelendiğinde, raporu sıradan taslaklardan ayıran en güçlü bölüm <strong>Madde 7.4 (Sonuçlandırma ve Değerlendirme)</strong> ile <strong>Madde 9 (Haftalık Uygulama Günlüğü)</strong> olarak öne çıkar. Rapor değerlendirmeyi dört ayrı mercekten yazar:</p>
+  <ol>
+    <li><strong>Gözlemsel Çıktılar (Observational Outcomes):</strong> Öğrencilerin doğrudan sonuca atlamak yerine adım adım çözüm üretme disiplini kazandığının somut örneklerle gözlenmesi.</li>
+    <li><strong>Hedef Kitle Geri Bildirimleri (Target Audience Feedback):</strong> Ders sonu değerlendirmelerinde akış şeması sembollerinin doğru kullanımı ve mantık hatalarının (<em>bug</em>) öğrencilerce yakalanması.</li>
+    <li><strong>Proje Ekibi Kazanımları (Team Gains):</strong> Teknik mühendislik bilgisini pedagojik dile sadeleştirme, sınıf yönetimi ve topluluk önünde etkili sunum becerileri.</li>
+    <li><strong>Öz Değerlendirme (Self-Evaluation):</strong> Uygulama sonrası ekip toplantısı ile öğretim yönteminin etkinliğinin ölçülmesi (Kazanım 8'in doğrudan karşılığı!).</li>
+  </ol>
+  <div class="box box--example"><span class="box__label">Örnek · Rapor Kalite Puanlama Modeli</span>
+    <p>Beş temel rapor bileşeninin her biri $w_i = 20$ puanlık bir denetim ağırlığına sahip olduğunda, toplam kalite puanı $S = \sum_{i=1}^{5} w_i \cdot c_i$ ($0 \le c_i \le 1$) ile izlenebilir. Örneğin 4 bileşen tam ($c_1=\dots=c_4=1$), beşincisi kısmi ($c_5 = 0{,}5$) ise $S = 80 + 10 = 90$ olur. Aşağıdaki rubrik denetçisinde her bölümün rapora kattığı değeri adım adım gör:</p>
+  </div>
+  <div id="tdp-rubric-stepper"></div>
+</section>
+
+<section class="lsec" id="surdurulebilirlik" data-min="3">
+  <h2>Projenin Sürdürülebilirliği (Sustainability — Madde 12)</h2>
+  <p>İyi bir TDP projesi dönem bitince rafa kalkmaz. Hem <em>Robotik Kodlama</em> formunda hem de <em>90 puanlık örnek raporda</em> sürdürülebilirlik üç eksende tanımlanır:</p>
+  <ul>
+    <li><strong>Yatay Yaygınlaştırma (Horizontal Scaling):</strong> Hazırlanan sunumların ve görsel akış şeması şablonlarının diğer okul seviyelerine, üniversitenin ilçelerdeki birimlerine ve başka üniversitelere uyarlanması.</li>
+    <li><strong>Kurumsal Devamlılık:</strong> Etkinliğin gönüllü öğrenci toplulukları bünyesinde sonraki dönemlerde tekrarlanabilir bir modele dönüşmesi.</li>
+    <li><strong>Disiplinlerarası Uyarlama:</strong> Görselleştirme temelli problem çözme tekniğinin yalnızca bilişim dersinde değil, süreç içeren diğer derslerde de kullanılabilmesi.</li>
+  </ul>
+  <div class="quiz" id="q-rapor-1">
+    <p class="quiz__q">Bir TDP final raporunun "Sürdürülebilirlik" (Madde 12) bölümünde aşağıdakilerden hangisi en güçlü ifadedir?</p>
+    <button class="quiz__opt">"Dönem bittiği için proje başarıyla sonlanmıştır ve tekrar edilmeyecektir."<span class="why">Bu ifade sürdürülebilirlik değil, tek seferlik kapanış anlatır.</span></button>
+    <button class="quiz__opt" data-correct>"Hazırlanan ders içerikleri ve görsel şablonlar gelecek dönemlerde farklı okul seviyelerinde ve öğrenci toplulukları aracılığıyla tekrarlanabilir."<span class="why">Doğru. Hem örnek form hem 90'lık rapor, içeriklerin başka birimlere, okullara ve öğrenci topluluklarına devredilebilir olmasını vurgular.</span></button>
+    <button class="quiz__opt">"Projenin maliyeti sıfırdır."<span class="why">Maliyet beyanı Madde 10'un konusudur; sürdürülebilirlik projenin gelecek dönemlerde nasıl yaşayacağını açıklar.</span></button>
+  </div>
+</section>
+
+<section class="lsec" id="puan-kiran-hatalar" data-min="2">
+  <h2>Final Raporunda Puan Kıran 4 Yaygın Hata</h2>
+  <div class="box box--trap"><span class="box__label">Tuzak · Teslim Öncesi Son Kontrol</span>
+    <ul>
+      <li><strong>Genel geçer cümleler:</strong> Tarih, okul adı ve işlenen konu vermeden yalnızca <em>"Çok verimli geçti"</em> yazmak.</li>
+      <li><strong>Şablon artıkları:</strong> Formun başındaki <code>XXXX</code> yer tutucularını veya eski akademik yılı değiştirmeyi unutmak.</li>
+      <li><strong>Öz değerlendirme boşluğu:</strong> Sadece hedef kitleyi anlatıp ekibin kendi kazanım ve öz değerlendirmesini (Kazanım 8) atlamak.</li>
+      <li><strong>Eksik personel / imza bilgisi:</strong> Danışman öğretim üyesi adı ile tüm ekip üyelerinin ad-soyad ve öğrenci numaralarının (Madde 6 ve rapor sonu) tutarsız olması.</li>
+    </ul>
+  </div>
+  <div class="quiz" id="q-rapor-2">
+    <p class="quiz__q">Projesinde hiç para harcamayan bir ekip, 13 maddelik final raporunun "10. Proje Maliyeti" bölümünü nasıl doldurmalıdır?</p>
+    <button class="quiz__opt">Madde 10'u belgeden tamamen silmelidir<span class="why">Resmi 13 maddelik şablon bütünlüğü korunmalıdır.</span></button>
+    <button class="quiz__opt">Rastgele tahmini bir kırtasiye tutarı yazmalıdır<span class="why">Gerçekleşmeyen bir harcamayı yazmak rapor dürüstlüğüne aykırıdır.</span></button>
+    <button class="quiz__opt" data-correct>Maddi maliyet gerekmediğini, mevcut okul olanakları ve ücretsiz araçlarla yürütüldüğünü açıkça belirtmelidir<span class="why">Doğru. 90 puan alan örnek rapor tam olarak bu şeffaf beyanı kullanır.</span></button>
+  </div>
+</section>
+
+</article>
+<script>
+(() => {
+  const criteria = [
+    { name: "1. Somut Kapsam, Tarih & Okul", pts: 20, detail: "Mecdude Başakıncı OO · 6 Mart & 13 Mart 2026 · 3 üye no + danışman net" },
+    { name: "2. Haftalık Uygulama Günlüğü", pts: 20, detail: "1. hafta algoritma rutinleri, 2. hafta akış şeması sembolleri ayrıntılı" },
+    { name: "3. Gözlemsel Çıktı & Geri Bildirim", pts: 20, detail: "Tahta çizimleri ve öğrencilerin bug yakalama gözlemleri belgeli" },
+    { name: "4. Ekip Kazanımı & Öz Değerlendirme", pts: 20, detail: "Pedagojik sadeleştirme, sınıf yönetimi ve dönem sonu ekip değerlendirmesi" },
+    { name: "5. Şeffaf Maliyet & Sürdürülebilirlik", pts: 15, detail: "Sıfır maliyet beyanı + şablonların diğer okul/topluluklara uyarlanması" }
+  ];
+  const frames = criteria.map((_, step) => {
+    const score = criteria.slice(0, step + 1).reduce((s, c) => s + c.pts, 0);
+    return {
+      step,
+      score,
+      caption: `<strong>Kontrol ${step + 1}/5 (${criteria[step].name}):</strong> ${criteria[step].detail}. Kümülatif rapor hazırlık skoru: <strong>${score} / 95</strong>.`
+    };
+  });
+  const el = document.getElementById("tdp-rubric-stepper");
+  if (el && window.Lab) {
+    Lab.stepper(el, {
+      title: "Final Raporu Kalite Denetçisi (90+ Puan Kontrol Listesi)",
+      frames,
+      render(f, idx, stage) {
+        const rows = criteria.map((c, i) => {
+          const passed = i <= f.step;
+          const active = i === f.step;
+          const b = active ? "var(--accent)" : (passed ? "var(--ok)" : "var(--border)");
+          const bg = passed ? "var(--ok-bg)" : "var(--paper)";
+          return `<div style="display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 10px;border:1.5px solid ${b};border-radius:8px;background:${bg};color:var(--fg);font-size:13px">
+            <div><strong>${c.name}</strong><div style="font-size:12px;color:var(--fg-muted)">${c.detail}</div></div>
+            <span style="white-space:nowrap;font-weight:700;color:${passed ? "var(--ok)" : "var(--fg-subtle)"}">${passed ? "+" + c.pts + " ✓" : "Bekliyor"}</span>
+          </div>`;
+        }).join("");
+        stage.innerHTML = `<div style="display:grid;gap:6px;margin-bottom:8px">${rows}</div>
+          <div style="display:flex;justify-content:space-between;align-items:center;padding:8px 10px;border-radius:8px;background:var(--blue-100);color:var(--blue-800);font-size:13px;font-weight:700">
+            <span>Tamamlanan Denetim: ${f.step + 1} / ${criteria.length}</span>
+            <span>Tahmini Hazırlık Skoru: ${f.score} puan</span>
+          </div>`;
+      }
+    });
+  }
+})();
+</script>

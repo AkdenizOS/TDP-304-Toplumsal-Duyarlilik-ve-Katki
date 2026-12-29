@@ -1,0 +1,122 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/course.schema.json",
+ "version": 2,
+ "code": "TDP 304",
+ "slug": "tdp-304",
+ "repo": "TDP-304-Toplumsal-Duyarlilik-ve-Katki",
+ "title": "Toplumsal Duyarlılık ve Katkı",
+ "program": "cse",
+ "year": 3,
+ "lead": "Akdeniz Üniversitesi Bilgisayar Mühendisliği TDP 304 sürecini baştan sona planla: kurum seçimi ve 91 kişilik kontenjan kuralları, 13 maddelik proje formu, mobil/IoT ve fine-tune LLM yazılım projeleri, saha atölyeleri ve 90+ puanlık sonuç raporu.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=hedef-ve-kazanimlar"
+ },
+ "questions": "exams/questions.json",
+ "parts": [
+  {
+   "id": "planlama-ve-kurum",
+   "title": "Planlama ve Kurum Seçimi",
+   "note": "Dersin 9 kazanımı, kurum kontenjan kuralları, resmi görevlendirme süreci ve 13 maddelik proje formu.",
+   "exam": "vize",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "hedef-ve-kazanimlar",
+     "title": "TDP 304'ün Amacı ve 9 Öğrenci Kazanımı",
+     "file": "lessons/hedef-ve-kazanimlar.html",
+     "lecture": "Slayt 1–6",
+     "min": 10,
+     "desc": "Toplumsal destek projelerinin hedefi, 9 temel kazanım ve kurum içi çalışma ilkeleri."
+    },
+    {
+     "kind": "lesson",
+     "slug": "kurum-secimi-ve-kontenjanlar",
+     "title": "Kurum Seçimi, Kontenjanlar ve Proje Rotaları",
+     "file": "lessons/kurum-secimi-ve-kontenjanlar.html",
+     "lecture": "Slayt 7–8, 11–12",
+     "min": 12,
+     "desc": "15 kurum kategorisi, 11 örnek kurum (91 kontenjan), kontenjan dolduğunda 2 alternatif rota ve karar simülatörü."
+    },
+    {
+     "kind": "lesson",
+     "slug": "proje-formu-ve-mantiksal-cerceve",
+     "title": "13 Maddelik Proje Formu ve Mantıksal Çerçeve",
+     "file": "lessons/proje-formu-ve-mantiksal-cerceve.html",
+     "lecture": "Slayt 9–10 · Form",
+     "min": 12,
+     "desc": "Resmi TDP formları, 13 zorunlu bölüm, Mantıksal Çerçeve Yaklaşımı (LFA) ve 15 haftalık iş planı simülatörü."
+    }
+   ]
+  },
+  {
+   "id": "uygulama-ve-raporlama",
+   "title": "Uygulama, Yazılım ve Raporlama",
+   "note": "Mobil+IoT ve fine-tune LLM yazılım rotaları, ortaokul algoritma atölyesi vakası ve 90 puanlık final raporu anatomisi.",
+   "exam": "final",
+   "items": [
+    {
+     "kind": "lesson",
+     "slug": "yazilim-projeleri-mobil-iot-llm",
+     "title": "Yazılım Projeleri: Mobil, IoT ve Fine-Tune LLM",
+     "file": "lessons/yazilim-projeleri-mobil-iot-llm.html",
+     "lecture": "Slayt 13–16",
+     "min": 12,
+     "desc": "4 kişilik yazılım ekibi kuralı, KADES/PatimeGelsin/UYUMA örnekleri ve DeepSeek/Llama tabanlı sesli chatbot zorunluluğu."
+    },
+    {
+     "kind": "lesson",
+     "slug": "saha-uygulamasi-ve-egitim-tasarimi",
+     "title": "Saha Uygulaması: Robotik ve Algoritma Atölyesi",
+     "file": "lessons/saha-uygulamasi-ve-egitim-tasarimi.html",
+     "lecture": "Form · Örnek Rapor",
+     "min": 12,
+     "desc": "Mecdude Başakıncı Ortaokulu vaka incelemesi, pedagojik sadeleştirme ve canlı akış şeması izleyici."
+    },
+    {
+     "kind": "lesson",
+     "slug": "degerlendirme-raporlama-ve-surdurulebilirlik",
+     "title": "Notlandırma, Sonuç Raporu ve Sürdürülebilirlik",
+     "file": "lessons/degerlendirme-raporlama-ve-surdurulebilirlik.html",
+     "lecture": "Slayt 11 · 90'lık Rapor",
+     "min": 12,
+     "desc": "Notlandırma ölçütleri, 90 puanlık final raporunun bölümleri, öz değerlendirme ve kalite denetçisi."
+    }
+   ]
+  },
+  {
+   "id": "pratik",
+   "title": "Kavram Kontrolü ve Pratik",
+   "note": "Slaytlar, kontenjan duyurusu, proje formu ve 90'lık örnek rapordan türetilmiş 15 kavram sorusu.",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "TDP 304 · Alıştırma Soruları",
+     "hash": "alistirma",
+     "count": 15
+    }
+   ]
+  }
+ ],
+ "resources": [
+  {
+   "group": "Ders Slaytları",
+   "title": "TDP 304 Ders Tanıtım, Kurumlar ve Yazılım Projeleri Slaytları (PDF)",
+   "file": "resources/slides/tdp304-ders-tanitim-slaytlari.pdf"
+  }
+ ],
+ "assignments": [
+  {
+   "title": "Örnek Proje Formu · Robotik ve Kodlama (PDF)",
+   "file": "assignments/proje-formu-robotik-kodlama.pdf"
+  },
+  {
+   "title": "Örnek Proje Formu · Robotik ve Kodlama (DOCX Şablon)",
+   "file": "assignments/proje-formu-robotik-kodlama.docx"
+  },
+  {
+   "title": "Örnek Final Raporu · 90 Puan · Mecdude Başakıncı Ortaokulu (PDF)",
+   "file": "assignments/tdp-final-report-example-90.pdf"
+  }
+ ]
+}

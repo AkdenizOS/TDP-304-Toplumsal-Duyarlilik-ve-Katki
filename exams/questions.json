@@ -1,0 +1,324 @@
+{
+  "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/questions.schema.json",
+  "version": 2,
+  "sources": {
+    "slayt": "TDP 304 Ders Tanıtım Slaytları (TDB304)",
+    "duyuru": "TDP 304 Kurum Kontenjanı ve Proje Seçenekleri Duyurusu (course-info.md)",
+    "form": "TDP Proje Formu Şablonu (Robotik ve Kodlama)",
+    "rapor90": "TDP Örnek Final Raporu (90 Puan · Mecdude Başakıncı Ortaokulu)"
+  },
+  "groups": [
+    {
+      "id": "alistirma",
+      "title": "TDP 304 · Kavram ve Süreç Alıştırmaları",
+      "note": "Ders slaytları, kontenjan duyurusu, proje formu ve 90 puanlık örnek rapordan hazırlanmış alıştırma soruları (çıkmış yazılı sınav değildir).",
+      "exam": "practice",
+      "primary": true
+    }
+  ],
+  "topics": [
+    {
+      "id": "hedef-ve-kazanimlar",
+      "title": "TDP 304'ün Amacı ve 9 Öğrenci Kazanımı",
+      "lesson": "hedef-ve-kazanimlar"
+    },
+    {
+      "id": "kurum-secimi-ve-kontenjanlar",
+      "title": "Kurum Seçimi, Kontenjanlar ve Proje Rotaları",
+      "lesson": "kurum-secimi-ve-kontenjanlar"
+    },
+    {
+      "id": "proje-formu-ve-mantiksal-cerceve",
+      "title": "13 Maddelik Proje Formu ve Mantıksal Çerçeve",
+      "lesson": "proje-formu-ve-mantiksal-cerceve"
+    },
+    {
+      "id": "yazilim-projeleri-mobil-iot-llm",
+      "title": "Yazılım Projeleri: Mobil, IoT ve Fine-Tune LLM",
+      "lesson": "yazilim-projeleri-mobil-iot-llm"
+    },
+    {
+      "id": "saha-uygulamasi-ve-egitim-tasarimi",
+      "title": "Saha Uygulaması: Robotik ve Algoritma Atölyesi",
+      "lesson": "saha-uygulamasi-ve-egitim-tasarimi"
+    },
+    {
+      "id": "degerlendirme-raporlama-ve-surdurulebilirlik",
+      "title": "Notlandırma, Sonuç Raporu ve Sürdürülebilirlik",
+      "lesson": "degerlendirme-raporlama-ve-surdurulebilirlik"
+    }
+  ],
+  "papers": [],
+  "questions": [
+    {
+      "id": "pratik-hedef-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["hedef-ve-kazanimlar"],
+      "stem": "TDP 304 dersinde etkinliklerin planlanması ve uygulanması sırasında ev sahibi kurumla ilgili temel özen kuralı nedir?",
+      "options": [
+        "Kurumun kendi olağan işleyişinin aksatılmaması",
+        "Kurumun haftalık ders çizelgesinin proje grubunca yeniden yazılması",
+        "Etkinliklerin yalnızca üniversite kampüsü içinde yapılması",
+        "Kurum personelinin tamamının proje ekibine üye kaydedilmesi"
+      ],
+      "answer": 0,
+      "why": "Slayt 5: Etkinliklerin planlanması ve uygulanmasında, etkinliğin yapılacağı kurum ve kuruluşların olağan işleyişinin aksatılmamasına özen gösterilir.",
+      "ref": "Alıştırma · TDP 304 slaytları (Slayt 5)",
+      "sources": ["slayt"]
+    },
+    {
+      "id": "pratik-hedef-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["hedef-ve-kazanimlar"],
+      "stem": "TDP 304 kapsamında önerilen projelerin özgünlüğüyle ilgili hangi ifade doğrudur?",
+      "options": [
+        "Yalnızca daha önce hiç yapılmamış sıfırdan fikirler kabul edilir",
+        "Özgün çalışmalar olabileceği gibi önceden yapılan çalışmaların devamı veya kamu/STK projelerine destek niteliğinde de olabilir",
+        "Sivil toplum kuruluşlarıyla ortak proje yürütmek yasaktır",
+        "Sadece belediyelerle ortak proje yapılabilir"
+      ],
+      "answer": 1,
+      "why": "Slayt 6: Hazırlanan proje önerileri özgün olabileceği gibi önceki çalışmaların devamı veya kamu kurumları/STK projelerine destek ve ortak çalışma niteliğinde olabilir.",
+      "ref": "Alıştırma · TDP 304 slaytları (Slayt 6)",
+      "sources": ["slayt"]
+    },
+    {
+      "id": "pratik-hedef-3",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["hedef-ve-kazanimlar"],
+      "stem": "Aşağıdakilerden hangisi TDP 304 dersini alan öğrencilerden beklenen 9 kazanımdan biri değildir?",
+      "options": [
+        "Yerel ve evrensel sorunlara karşı duyarlı olmak ve aktif çözüm üretmek",
+        "Panel, konferans, kongre ve sempozyum gibi bilimsel etkinliklere katılmak",
+        "Öz değerlendirme ve yaratıcı düşünme becerilerini geliştirmek",
+        "Projeyi ticari kâr elde edecek şekilde şirketleştirmek"
+      ],
+      "answer": 3,
+      "why": "Slayt 3'teki 9 kazanım toplumsal duyarlılık, aktif katılım, etkili iletişim, bilimsel etkinliklere katılım, öz değerlendirme ve yaratıcı düşünmeyi kapsar; ticari kâr zorunluluğu yoktur.",
+      "ref": "Alıştırma · TDP 304 slaytları (Slayt 3)",
+      "sources": ["slayt"]
+    },
+    {
+      "id": "pratik-kurum-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["kurum-secimi-ve-kontenjanlar"],
+      "stem": "Paylaşılan kurumlardaki kontenjanların tamamı dolduğunda ders duyurusuna göre öğrencinin iki resmi seçeneği nelerdir?",
+      "options": [
+        "Dersi gelecek yıla bırakmak veya bireysel makale ödevi yazmak",
+        "Kendi kurumunu bağımsız olarak bulup proje yürütmek veya toplumsal fayda sağlayan mobil ve IoT tabanlı bir yazılım projesi geliştirmek",
+        "Dolu kurum listesine yedek isim yazdırmaya devam etmek",
+        "Sadece ders içi yazılı sınava girip projeden muaf olmak"
+      ],
+      "answer": 1,
+      "why": "course-info.md duyurusu: Kontenjanlar dolduğunda isim yazılmamalı; ya bağımsız bir kurum bulunmalı ya da toplumsal fayda sağlayan mobil ve IoT tabanlı yazılım projesi seçilmelidir.",
+      "ref": "Alıştırma · TDP 304 kontenjan duyurusu",
+      "sources": ["duyuru", "slayt"]
+    },
+    {
+      "id": "pratik-kurum-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["kurum-secimi-ve-kontenjanlar"],
+      "stem": "Öğrenci gruplarının seçtikleri ortaokul, lise veya kuruma resmi olarak gidebilmesi için hangi idari onay süreci gereklidir?",
+      "options": [
+        "Sadece grup üyelerinin sözlü anlaşması yeterlidir",
+        "Mühendislik Fakültesi Bölüm Kurulu kararı ve Dekanlık görevlendirmesi",
+        "Yalnızca belediye meclisi onayı",
+        "Kurum müdürünün WhatsApp mesajı"
+      ],
+      "answer": 1,
+      "why": "Slayt 11: Öğrenci grupları Mühendislik Fakültesi bölüm kurulu kararı ve dekanlık görevlendirmesi ile ilgili kurumlara giderler.",
+      "ref": "Alıştırma · TDP 304 slaytları (Slayt 11)",
+      "sources": ["slayt"]
+    },
+    {
+      "id": "pratik-kurum-3",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["kurum-secimi-ve-kontenjanlar"],
+      "stem": "Slayt 12'deki örnek kurumlar listesinde en yüksek öğrenci kontenjanına (20 kişi) sahip olan kuruluş hangisidir?",
+      "options": [
+        "Konyaaltı İstek Koleji",
+        "Mecdude Başakıncı Ortaokulu",
+        "Türkiye Eğitim Gönüllüleri Vakfı (TEGV) Antalya Şubesi",
+        "Sefa Akın Ortaokulu"
+      ],
+      "answer": 2,
+      "why": "Slayt 12: TEGV Antalya Şubesi 20 kişi ile en yüksek kontenjana sahiptir (ANTÇEV, Adem Tolunay, Hüsnüye Özdilek ve Atatürk Meslek Lisesi 10'ar, Mecdude Başakıncı 6, diğerleri 5'er kişidir).",
+      "ref": "Alıştırma · TDP 304 slaytları (Slayt 12)",
+      "sources": ["slayt"]
+    },
+    {
+      "id": "pratik-form-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["proje-formu-ve-mantiksal-cerceve"],
+      "stem": "Örnek TDP Proje Formu'ndaki 15 haftalık iş planında 1–4. haftalar hangi temel çalışma metodolojisine ayrılmıştır?",
+      "options": [
+        "Proje final şenliği ve sunumu",
+        "Projeyi yazma / hazırlama süreci ve Projelerde Mantıksal Çerçeve Yaklaşımı (LFA)",
+        "Sahada son hafta uygulama kapanışı",
+        "Sadece sosyal medya afişi tasarımı"
+      ],
+      "answer": 1,
+      "why": "Proje Formu Madde 13: 1–4. haftalar proje yazma/hazırlama süreci ve Projelerde Mantıksal Çerçeve Yaklaşımı'na ayrılır; 5–8 son hazırlık, 9–12 saha uygulaması, 13–15 final etkinliği ve sonuç raporudur.",
+      "ref": "Alıştırma · TDP 304 proje formu (Madde 13)",
+      "sources": ["form"]
+    },
+    {
+      "id": "pratik-form-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["proje-formu-ve-mantiksal-cerceve"],
+      "stem": "Proje Formu'nun 7. maddesi olan 'Projenin İşleyişi' hangi dört ardışık aşamadan oluşur?",
+      "options": [
+        "Kodlama → Derleme → Paketleme → Satış",
+        "Planlama → Hazırlık → Uygulama → Sonuçlandırma ve Değerlendirme",
+        "Bütçeleme → Reklam → Sınav → Mezuniyet",
+        "Araştırma → Patent → Lisanslama → Kapanış"
+      ],
+      "answer": 1,
+      "why": "Proje Formu Madde 7: İşleyiş sırasıyla Planlama Aşaması, Hazırlık Aşaması, Uygulama Aşaması ve Sonuçlandırma ve Değerlendirme aşamalarından oluşur.",
+      "ref": "Alıştırma · TDP 304 proje formu (Madde 7)",
+      "sources": ["form", "rapor90"]
+    },
+    {
+      "id": "pratik-yazilim-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["yazilim-projeleri-mobil-iot-llm"],
+      "stem": "Yazılım tabanlı bir toplumsal duyarlılık projesi seçen öğrenciler en fazla kaç kişilik bir ekip kurabilir?",
+      "options": [
+        "Yalnızca bireysel (1 kişi)",
+        "En fazla 2 kişi",
+        "En fazla 4 kişi",
+        "En fazla 10 kişi"
+      ],
+      "answer": 2,
+      "why": "course-info.md duyurusu: 'If you choose to pursue a software project, you may form a team of up to four members.' (En fazla 4 kişilik ekip).",
+      "ref": "Alıştırma · TDP 304 kontenjan duyurusu",
+      "sources": ["duyuru"]
+    },
+    {
+      "id": "pratik-yazilim-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["yazilim-projeleri-mobil-iot-llm"],
+      "stem": "Slayt 16'daki Mobil ve LLM tabanlı sesli chatbot proje seçeneğinde hangi teknik gereksinim açıkça zorunlu tutulmuştur?",
+      "options": [
+        "Sadece kural tabanlı if-else yanıtları yazılması",
+        "DeepSeek veya Llama ile kendi dil modelinin fine-tune edilmesi",
+        "Uygulamanın yalnızca masaüstü tarayıcıda çalışması",
+        "Sesli arayüzün tamamen devre dışı bırakılması"
+      ],
+      "answer": 1,
+      "why": "Slayt 16: 'Mobil ve LLM tabanlı sesli chatbot uygulama olması zorunludur (Deepseek ve Llama ile kendi dil modelinizi fine-tune yapılması zorunludur).'",
+      "ref": "Alıştırma · TDP 304 slaytları (Slayt 16)",
+      "sources": ["slayt"]
+    },
+    {
+      "id": "pratik-yazilim-3",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["yazilim-projeleri-mobil-iot-llm"],
+      "stem": "Slayt 13–15'te Mobil ve IoT tabanlı sosyal sorumluluk yazılım projeleri için ilham olarak verilen gerçek uygulama üçlüsü hangisidir?",
+      "options": [
+        "KADES, PatimeGelsin ve UYUMA",
+        "Spotify, Netflix ve Steam",
+        "AutoCAD, MATLAB ve Proteus",
+        "e-Okul, MEBBİS ve YÖKSİS"
+      ],
+      "answer": 0,
+      "why": "Slayt 13–15 sırasıyla KADES (Kadın Destek), PatimeGelsin (sokak/evcil hayvan desteği) ve UYUMA (Uyuşturucu ile Mücadele) uygulamalarını sosyal sorumluluk örnekleri olarak sunar.",
+      "ref": "Alıştırma · TDP 304 slaytları (Slayt 13–15)",
+      "sources": ["slayt"]
+    },
+    {
+      "id": "pratik-saha-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["saha-uygulamasi-ve-egitim-tasarimi"],
+      "stem": "Mecdude Başakıncı Ortaokulu'nda 90 puan alan örnek TDP projesinde 1. hafta algoritma mantığı ortaokul öğrencilerine nasıl somutlaştırılmıştır?",
+      "options": [
+        "Doğrudan C++ işaretçi aritmetiği ve bellek adresleri anlatılarak",
+        "Çay demleme ve okula hazırlık gibi günlük yaşam rutinleri adım adım sıralanarak",
+        "Üniversite düzeyinde NP-tamlık ispatları çözülerek",
+        "Yalnızca İngilizce akademik makale okutularak"
+      ],
+      "answer": 1,
+      "why": "90 puanlık örnek final raporu: 1. haftada algoritma kavramı çay demleme ve okula hazırlık gibi günlük yaşam rutinleriyle somutlaştırılmış, 2. haftada ise evrensel akış şeması sembollerine geçilmiştir.",
+      "ref": "Alıştırma · TDP 304 örnek final raporu (90 puan)",
+      "sources": ["rapor90"]
+    },
+    {
+      "id": "pratik-saha-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["saha-uygulamasi-ve-egitim-tasarimi"],
+      "stem": "Örnek final raporundaki 2. hafta akış şeması (flowchart) atölyesinde koşul kontrolü (ör. tek-çift sayı kontrolü) hangi evrensel sembolle gösterilir?",
+      "options": [
+        "Elips (Terminal — Başla / Bitir)",
+        "Dikdörtgen (İşlem / Atama)",
+        "Eşkenar dörtgen (Karar / Koşul)",
+        "Düz çizgi (Akış oku)"
+      ],
+      "answer": 2,
+      "why": "Akış şemalarında elips başlangıç/bitiş (terminal), dikdörtgen işlem, paralelkenar giriş/çıkış, eşkenar dörtgen ise evet/hayır dallanmalı karar (koşul) adımlarını temsil eder.",
+      "ref": "Alıştırma · TDP 304 örnek final raporu (90 puan)",
+      "sources": ["rapor90"]
+    },
+    {
+      "id": "pratik-rapor-1",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["degerlendirme-raporlama-ve-surdurulebilirlik"],
+      "stem": "Slayt 11'deki notlandırma açıklamasına göre saha eğitim projelerinde öğrencilerin ders notları temelde neye göre verilir?",
+      "options": [
+        "Yalnızca proje sloganının uzunluğuna göre",
+        "İlgili ortaokul ve lisedeki öğrencilerin gerçekleştirdiği etkinlikler ve çıktılar üzerinden",
+        "Proje için harcanan toplam para miktarına göre",
+        "Sadece çoktan seçmeli final sınavına göre"
+      ],
+      "answer": 1,
+      "why": "Slayt 11: 'Notlar ilgili lise ve ortaokuldaki öğrencilerin gerçekleştirdiği etkinlikler üzerinden verilecektir.' Proje maliyeti sıfır olabilir (90'lık örnek raporda olduğu gibi).",
+      "ref": "Alıştırma · TDP 304 slaytları (Slayt 11) ve örnek rapor",
+      "sources": ["slayt", "rapor90"]
+    },
+    {
+      "id": "pratik-rapor-2",
+      "type": "mcq",
+      "group": "alistirma",
+      "exam": "practice",
+      "topics": ["degerlendirme-raporlama-ve-surdurulebilirlik"],
+      "stem": "90 puan alan örnek final raporunun 'Sonuçlandırma ve Değerlendirme' bölümü hangi dört somut alt başlık etrafında yapılandırılmıştır?",
+      "options": [
+        "Reklam bütçesi, sponsor logosu, sosyal medya beğeni sayısı, donanım faturası",
+        "Gözlemsel çıktılar, hedef kitle geri bildirimleri, proje ekibi kazanımları ve öz değerlendirme",
+        "Sadece fotoğraf kolajı ve imza listesi",
+        "Kaynak kod satır sayısı, derleme süresi, RAM kullanımı ve disk boyutu"
+      ],
+      "answer": 1,
+      "why": "90 puanlık örnek final raporu Madde 7.4: Gözlemsel Çıktılar, Hedef Kitle Geri Bildirimleri, Proje Ekibi Kazanımları ve Öz Değerlendirme alt başlıklarıyla somut kanıt sunar.",
+      "ref": "Alıştırma · TDP 304 örnek final raporu (90 puan)",
+      "sources": ["rapor90"]
+    }
+  ]
+}
